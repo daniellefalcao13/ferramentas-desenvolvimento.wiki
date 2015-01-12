@@ -2,7 +2,17 @@
 
 If you need resources to learn about front-end performance here is the best place.
 
+
 ## General
+### Wordpress Plugins
+* [Contact Form 7](https://wordpress.org/plugins/contact-form-7/)
+* [Contact Form DB](https://wordpress.org/plugins/contact-form-7-to-database-extension/)
+* [Restricted Site Access](https://wordpress.org/plugins/restricted-site-access/)
+* [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/)
+* [Flamingo](https://wordpress.org/plugins/flamingo/)
+* [W3 Total Cache](https://wordpress.org/plugins/w3-total-cache/)
+* [WordPress SEO by Yoast](https://wordpress.org/plugins/wordpress-seo/)
+* [WP Mail SMTP](https://wordpress.org/plugins/wp-mail-smtp/)
 
 ### Books
 
