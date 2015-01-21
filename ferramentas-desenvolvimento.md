@@ -13,6 +13,7 @@ If you need resources to learn about front-end performance here is the best plac
 * [W3 Total Cache](https://wordpress.org/plugins/w3-total-cache/)
 * [WordPress SEO by Yoast](https://wordpress.org/plugins/wordpress-seo/)
 * [WP Mail SMTP](https://wordpress.org/plugins/wp-mail-smtp/)
+* [Backup Wordpress](https://wordpress.org/plugins/backupwordpress/screenshots/)
 
 ### Books
 
