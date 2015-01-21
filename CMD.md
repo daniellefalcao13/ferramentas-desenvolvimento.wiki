@@ -32,10 +32,44 @@
 * cria documento 'bemvindo.txt' e concatena o texto "entraTextoDois" no documento
 
 ### cat bemvindo.txt
+### less bemvindo.txt
 * abre o documento bemvindo.txt na prompt de comando
 
 ### cat *.txt
 * abre todos os arquivos .txt
+
+### head arquivo.txt
+* abre todos os arquivos mostrando as 10 primeiras linhas
+
+### tail arquivo.txt
+### tail -n 3 arquivo.txt
+* abre todos os arquivos mostrando as 10 ultimas linhas
+
+### vi arquivo.txt 
+* abre o arquivo para edicao
+* i - aparece no item atual
+* a - aparece no caractere seguinte
+* x - remove um comando
+* dd - remover uma linha por completo
+* A - aparece no inicio da linha
+* G - vai para a ultima linha
+* 5G - vai para linha 5
+* 0 - inicio da linha
+* /textoQueprocura - fz pesquisa   e digite n para navegar
+
+
+
+### :q 
+* sair
+
+### :w 
+* salvar
+
+### :wq 
+* salvar e sair
+
+### :q! 
+* sair sem salvar
 
 ### clear
 * limpa a tela
@@ -74,6 +108,9 @@
 ### unzip -l nomeArquivo.zip
 ### tar -vxzf nomeArquivo.tar.gz
 * ver os arquivos que estao dentro
+
+### touch benvindo.txt 
+* é como tocar num arquivo atualizando a sua data
 
 
 
