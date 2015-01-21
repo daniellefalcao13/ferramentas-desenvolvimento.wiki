@@ -34,13 +34,32 @@
 ## cat bemvindo.txt
 - abre o documento bemvindo.txt na prompt de comando
 
+## cat *.txt
+- abre todos os arquivos .txt
+
 ## clear
 - limpa a tela
 
 ## mkdir nomeDiretorio
 - Cria um novo diretório
 
+## rmdir nomeDiretorio
+- Remove diretorio
 
+## rm -r nomeDiretorio
+- Remove o diretório com os arquivos dentro
+
+## rm bemvindo.txt
+- Remove um arquivo
+
+## mv bemvindo.txt bemvindoNovoNome.txt
+- renomear o arquivo
+
+## mv bemvindo.txt nomeDaPastaQueVaiMover/bemvindo.txt
+- move o arquivo bemvindo.txt para a pasta nomeDaPastaQueVaiMover
+
+## cp -r nomepastadiretorio nomePastaqueVaiReceberArquivos
+- copia o diretório nomepastadiretorio para nomePastaqueVaiReceberArquivos
 
 
 
