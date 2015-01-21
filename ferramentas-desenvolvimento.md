@@ -15,6 +15,11 @@ If you need resources to learn about front-end performance here is the best plac
 * [WP Mail SMTP](https://wordpress.org/plugins/wp-mail-smtp/)
 * [Backup Wordpress](https://wordpress.org/plugins/backupwordpress/screenshots/)
 
+
+### CSS
+* [Gradient Animator]( http://www.gradient-animator.com/ )
+
+
 ### Books
 
 * [Steve Souders - High Performance Web Sites](http://www.google.com/products?q=high+performance+web+sites&hl=en)
