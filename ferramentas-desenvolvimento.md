@@ -14,7 +14,7 @@ If you need resources to learn about front-end performance here is the best plac
 * [WordPress SEO by Yoast](https://wordpress.org/plugins/wordpress-seo/)
 * [WP Mail SMTP](https://wordpress.org/plugins/wp-mail-smtp/)
 * [Backup Wordpress](https://wordpress.org/plugins/backupwordpress/screenshots/)
-
+* [Simple Custom Post Order](https://wordpress.org/plugins/simple-custom-post-order/)
 
 ### CSS
 * [Gradient Animator]( http://www.gradient-animator.com/ )
