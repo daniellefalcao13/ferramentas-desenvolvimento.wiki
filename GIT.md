@@ -13,9 +13,11 @@ GIT DIRECTORY
 * ABRE O BASH
 
 * CADASTRE SEU USUARIO
+
 git config --global user.name "Danielle Falcao"
 
 * CADASTRE SEU EMAIL
+
 git config --global user.email "danielle@agenciaazul.com.br"
 
 
