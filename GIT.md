@@ -18,9 +18,53 @@ git config --global user.name "Danielle Falcao"
 
 * CADASTRE SEU EMAIL
 
-git config --global user.email "danielle@agenciaazul.com.br"
+git config --global user.email "contato.danifalcao@gmail.com.br"
 
 
 ### - TROCAR O CAMINHO DOS ARQUIVOS NO GIT
 * Va no icone do git bash
 * clique em propriedades e altere o endereco "Iniciar em"
+
+
+## 2 - Iniciando o GIT
+//Inicie o comando na pasta do seu repositorio
+git init
+
+## 3 - Adicione os arquivos
+git add nomearquivo.txt
+git add *.txt
+git add .
+
+
+## 4 - Para saber os status
+git status
+
+## 5 - Enviar os arquivos para o repositório
+git commit -m "entra a mensagem aqui"
+//depois de adicionado vc tem que mandar os arquivos para o repositório
+
+## 6 - Colocar um arquivo que você não quer ter as versões controladas
+//readme.txt
+//Crie um arquivo chamado .gitignore e dentro dele você coloca o nome dos arquivos ou pastas 
+
+## 7 - Add e Commit juntos
+git commit -a -m "entra mensagem aqui"
+
+## 8 - Consultar as alteracoes que voce fez nos arquivos
+git diff
+git diff --staged
+
+## 9 - Para ver as alteracoes que foi feito no repositorio
+git log
+git log -p
+git log -p - 1  //traz somente 1 commit
+git log --pretty=oneline
+
+
+## 10 - Sair do END
+//basta digitar comando Q
+
+
+## 11 - Para acessar a interface do git
+gitk
+
