@@ -1,11 +1,4 @@
-WORKING DIRECTORY
-git add
-
-
-STAGING AREA
-git commit
-
-GIT DIRECTORY
+http://rogerdudler.github.io/git-guide/index.pt_BR.html
 
 
 
@@ -67,4 +60,3 @@ git log --pretty=oneline
 
 ## 11 - Para acessar a interface do git
 gitk
-
