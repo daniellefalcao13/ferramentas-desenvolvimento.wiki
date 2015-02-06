@@ -86,6 +86,9 @@
 ### rm bemvindo.txt
 * Remove um arquivo
 
+### rm -f nomeDiretorio
+* Remove o arquivo sem ser perguntado
+
 ### mv bemvindo.txt bemvindoNovoNome.txt
 * renomear o arquivo
 
@@ -111,7 +114,6 @@
 
 ### touch benvindo.txt 
 * é como tocar num arquivo atualizando a sua data
-
 
 
 
