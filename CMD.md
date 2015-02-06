@@ -87,7 +87,10 @@
 * Remove um arquivo
 
 ### rm -f nomeDiretorio
-* Remove o arquivo sem ser perguntado
+* Remove o arquivo sem ser perguntado *MUITO CUIDADO
+
+### rm -Rf nomeDiretorio
+* Remove o arquivo sem ser perguntado e todas os arquivos dentro das pasta. *MUITO CUIDADO
 
 ### mv bemvindo.txt bemvindoNovoNome.txt
 * renomear o arquivo
@@ -111,6 +114,9 @@
 ### unzip -l nomeArquivo.zip
 ### tar -vxzf nomeArquivo.tar.gz
 * ver os arquivos que estao dentro
+
+### tar -zcvf nomeArquivo.tar.gz nomedapasta/
+* cria um arquivo zipado
 
 ### touch benvindo.txt 
 * é como tocar num arquivo atualizando a sua data
