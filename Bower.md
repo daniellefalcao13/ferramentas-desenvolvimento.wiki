@@ -38,13 +38,26 @@
 `
 
 **6- Confira se esta ok**
-
 `ls`
 * vai aparecer o arquivo bower.json
 
-**7- Instalando o Jquery com o Bower**
 
+**7- Instalando o Jquery com o Bower**
 `bower install jquery --save`
+
+**8- Insatlando dependencias somente no ambiente dev**
+`bower install phantom --save-dev`
+
+**9- Instalando bootstrap**
+`bower install bootstrap --save`
+
+**10- Insatlando select2**
+`bower install select2 --save`
+
+**11- Instalando os componentes**
+`bower install`
+
+
 
 **Referência:**
 [https://www.youtube.com/watch?v=10PezATvf4k](https://www.youtube.com/watch?v=10PezATvf4k)
