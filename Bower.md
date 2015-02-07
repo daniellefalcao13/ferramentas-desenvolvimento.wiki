@@ -6,22 +6,22 @@
 `npm install -g bower`
 
 
-**2- Crie uma pasta no desktop  **
+**2- Crie uma pasta no desktop**
 
 `mkdir sc_bower`
 
-**3- Acesse a pasta  **
+**3- Acesse a pasta**
 
 `cd sc_bower`
 
 
-**4- Inicie o Bower  **
+**4- Inicie o Bower**
 
 `bower init`
 
 
 
-**5- Coloque os dados iniciais  **
+**5- Coloque os dados iniciais**
 
 `name: sc_bower
  version: 0.0.0
@@ -37,7 +37,7 @@
 
 `
 
-**6- Confira se esta ok **
+**6- Confira se esta ok**
 
 `ls`
 * vai aparecer o arquivo bower.json
