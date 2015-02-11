@@ -4,6 +4,11 @@ If you need resources to learn about front-end performance here is the best plac
 
 
 ## General
+
+* [Flipboard](https://flipboard.com/)
+* [getpocket](http://getpocket.com/a/queue/)
+
+
 ### Wordpress Plugins
 * [Contact Form 7](https://wordpress.org/plugins/contact-form-7/)
 * [Contact Form DB](https://wordpress.org/plugins/contact-form-7-to-database-extension/)
