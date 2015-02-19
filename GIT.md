@@ -24,7 +24,9 @@ git config --global user.email "contato.danifalcao@gmail.com.br"
 
 ## 2 - Iniciando o GIT
 //Inicie o comando na pasta do seu repositorio
+```
 git init
+```
 
 ## 3 - Adicione os arquivos
 ```
