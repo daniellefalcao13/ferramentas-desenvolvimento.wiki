@@ -36,7 +36,9 @@ git add .
 ```
 
 ## 4 - Para saber os status
+```
 git status
+```
 
 ## 5 - Enviar os arquivos para o repositório
 ```
