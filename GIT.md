@@ -11,7 +11,7 @@ git config --global user.name "Danielle Falcao"
 
 * CADASTRE SEU EMAIL
 
-git config --global user.email "contato.danifalcao@gmail.com.br"
+'git config --global user.email "contato.danifalcao@gmail.com.br"'
 
 
 ### - TROCAR O CAMINHO DOS ARQUIVOS NO GIT
