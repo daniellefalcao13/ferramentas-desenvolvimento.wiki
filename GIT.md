@@ -48,7 +48,8 @@ git commit -m "entra a mensagem aqui"
 
 ## 6 - Colocar um arquivo que você não quer ter as versões controladas
 //readme.txt
-//Crie um arquivo chamado .gitignore e dentro dele você coloca o nome dos arquivos ou pastas 
+
+//Crie um arquivo chamado ```.gitignore ``` e dentro dele você coloca o nome dos arquivos ou pastas 
 
 ## 7 - Add e Commit juntos
 git commit -a -m "entra mensagem aqui"
@@ -62,17 +63,32 @@ git diff --staged
 ## 9 - Para ver as alteracoes que foi feito no repositorio
 ```
 git log
-git log -p
+git log -p  //você ver todos os commit em ordem cronológica 
 git log -p - 1  //traz somente 1 commit
-git log --pretty=oneline
+git log --pretty=oneline  //serve para mostrar codigo de cada comit e a mensagem deste commit
 ```
 
 ## 10 - Sair do END
-```
+
 //basta digitar comando Q
+```
+q
 ```
 
 ## 11 - Para acessar a interface do git
 ```
 gitk
 ```
+
+
+## 12 - Editar o commit enviado, não cria um novo commit
+```
+git commit --amend -m "Editar o commit enviado"
+```
+
+## 13 - Remover o arquivo da Stage Area
+```
+git reset HEAD novo.php
+
+```
+// isto serve para quando você adicionou um arquivo mas como este arquivo é de teste voce nao quer dar
