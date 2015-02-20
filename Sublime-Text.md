@@ -1,4 +1,31 @@
-##Clipboard History (https://github.com/kemayo/sublime-text-2-clipboard-history)
+##Emmet
+(https://github.com/sergeche/emmet-sublime#readme)
+Esse com toda certeza, é o plugin mais útil pra mim. Nele você diminui o tempo seu workflow ao máximo, escrevendo apenas abreviações do seu código HTML/CSS.
+
+##Git
+(https://sublimegit.net/)
+As funções que este plugin faz, dispensam apresentações, porém não deixa de ser muito útil quando você quer fazer aquele commit rápido.
+
+##BracketHighlighter
+(https://github.com/facelessuser/BracketHighlighter)
+Esse plugin é muito útil quando você quer achar onde que aquela tag está fechando, ou quando as chaves se abriram. Muito útil.
+
+##Alignment
+(http://wbond.net/sublime_packages/alignment)
+Ótimo plugin pra quem tem aquela agonia quando tudo está desalinhado. Esse plugin faz todo o trabalho pra você.
+
+##DocBlockr
+(https://github.com/spadgos/sublime-jsdocs)
+Você, que óbviamente documenta seu código e deixa ele sempre entendível para você, e quem vai editar depois, esse plugin adianta muita coisa quando se vai criar um bloco de documentação em JavaScript, PHP, CoffeeScript, Actionscript, C e C++.
+
+##ColorPicker
+(http://weslly.github.io/ColorPicker/)
+Quer usar aquela cor mas não lembra o código dela? É só baixar esse plugin e pronto!
+
+
+
+##Clipboard History 
+(https://github.com/kemayo/sublime-text-2-clipboard-history)
 
 Este plugin guarda um histórico dos seus CTRLs+Cs e para ver uma lista do que já copiamos, pressionamos CTRL+ALT+V (é perfeito)
 
