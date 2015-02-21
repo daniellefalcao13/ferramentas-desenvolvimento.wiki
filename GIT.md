@@ -92,3 +92,115 @@ git reset HEAD novo.php
 
 ```
 // isto serve para quando você adicionou um arquivo mas como este arquivo é de teste voce nao quer dar
+
+
+## 14 - Reverter o arquivo para o status original do commit
+```
+git checkout -- novo.php
+
+```
+//você pode alterar o arquivo, mas se quiser voltar para o status do commit atual é só dar este comando
+
+## 15 - Para deletar um arquivo
+```
+git rm novo.php
+
+```
+
+## 16 - Para ver se existe uma tag
+```
+git tag
+
+```
+
+## 17 - Criar Git Tag
+```
+git tag -a v1.0 -m "versao 1.0"
+
+```
+
+## 18 - Selecionar texto
+```
+1- vai no icone do lado esquerdo
+2- editar e selecionar
+3- seleciona o texto
+4- aperta enter para copiar
+5- depois aperta ctrl insert
+```
+
+
+## 19 - Criar uma tag de um  commit
+```
+git tag -a v-.0 0909098786878979898989809808057567565657657578 -m "versao 0.0"
+
+```
+//voce dar o git log para pegar o numero da versao e depois seleciona o numero e cola
+
+## 20 - Para mostrar a tag criada
+```
+git show v0.0
+
+```
+
+## 21 - Colocar os arquivos de uma determinada tag no seu terminal
+```
+git checkout v1.0
+
+```
+//no seu editor sublime vai trocar os arquivos
+
+```
+git checkout master
+
+```
+//para voltar para o padrao versao master do sistema
+
+
+## 22 - Deletar uma tag
+
+```
+git tag -d v1.0
+
+```
+
+## 23 - Deletar uma tag
+
+```
+git tag -d v1.0
+
+```
+
+
+## 24 - Criar uma branch
+
+```
+git branch nomebranch
+
+```
+//faz transicao para a branch
+```
+git checkout nomebranch
+
+```
+
+//para  criar e colocar os arquivos na determinada branch
+```
+git checkout -b nomebranch
+
+```
+
+
+## 25 - Para voce mescar as alteracoes da branch com o master
+
+```
+git merge nomebranch
+
+```
+//voce no ambiente master da este commit
+
+
+```
+git branch -d nomebranch
+
+```
+//voce pode deletar depois a branch de teste apos finalizar
