@@ -210,3 +210,8 @@ git branch -d nomebranch
 ```
 $ git pull
 ```
+
+## 27 - Remover arquivos excluídos
+```
+git add -u
+```
