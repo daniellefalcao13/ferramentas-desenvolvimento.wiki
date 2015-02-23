@@ -216,3 +216,19 @@ $ git pull
 ```
 git add -u
 ```
+
+
+## 28 -Limpar a tela
+```
+Clear
+```
+
+## 29 - Sair
+```
+exit
+```
+
+## 30 - Sair de um comando, como quando usa o git log por exemplo
+```
+q
+```
