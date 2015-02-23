@@ -1,3 +1,4 @@
+http://git-scm.com/docs
 http://rogerdudler.github.io/git-guide/index.pt_BR.html
 http://mariomoraesneto.blogspot.com.br/2012/11/git-dicas-basicas-e-praticas.html
 
