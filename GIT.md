@@ -204,3 +204,9 @@ git branch -d nomebranch
 
 ```
 //voce pode deletar depois a branch de teste apos finalizar
+
+
+## 26 - Atualizar repositório local
+```
+$ git pull
+```
