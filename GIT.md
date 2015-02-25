@@ -202,6 +202,10 @@ git checkout -b nomebranch
 ```
 git merge nomebranch
 
+//A opção –no-ff é utilizada para forçar a criação de um commit, sem ela o merge não cria commit e fica mais difícil recuperar o código anterior.
+git merge --no-ff nomebranch 
+
+
 ```
 //voce no ambiente master da este commit
 
