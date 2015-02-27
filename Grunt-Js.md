@@ -1,3 +1,13 @@
+https://www.youtube.com/watch?v=4oWPK4pdQwQ
+http://www.felipefialho.com/blog/2013/grunt-voce-deveria-estar-usando/#.VO_jGvnF9Z8
+https://www.youtube.com/watch?v=4oWPK4pdQwQ
+https://www.youtube.com/watch?v=hV526sPtFoc
+https://www.youtube.com/watch?v=Dr0tZjUUqyo
+https://www.youtube.com/playlist?list=PLpP9FLMkNf55_LqrPuSUxcs84bMvQiPD8
+https://www.youtube.com/playlist?list=PLluNWR0pkjQ9oLVgf3BgEycyVfN2UWyU-
+https://www.youtube.com/playlist?list=PL-o2j1tR_sdfd_ElxyxI62a64ACWiR3Or
+https://www.youtube.com/playlist?list=PLEDbaVSIL58OIafQDic0A_eeGnlsRjKI-
+
 ##Instalando
 Por onde começar
 
