@@ -186,8 +186,23 @@ grunt connect
 ```
 Agora você tem um servidor rodando.
 Basta agora acessar
-Agora você já tem o comando grunt disponível no seu terminal o/
 
+
+##Plugins 
+[Plugins Grunt Js](http://gruntjs.com/plugins) 
+
+
+###Grunt Contrib Compass
+(https://www.npmjs.com/package/grunt-contrib-compass)
+
+É necessário que você tenha o Ruby, Compass e o Sass instalado na sua maquina.
+
+```
+npm install grunt-contrib-compass --save-dev
+```
+```
+grunt.loadNpmTasks('grunt-contrib-compass');
+```
 
 
 ##PROJETOS EXISTENTES
