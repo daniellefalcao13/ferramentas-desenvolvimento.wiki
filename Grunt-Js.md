@@ -74,7 +74,7 @@ npm init
 }
 ```
 
-2. Instalar o Grunt no seu projeto. 
+2.Instalar o Grunt no seu projeto. 
 No local do projeto rode o seguinte comando:
 
 ```
@@ -83,9 +83,109 @@ npm install grunt --save-dev
 e não npm install -g grunt --save-dev que é globalmente
 ```
 
-3.Criar o Gruntfile.js:
+3.Crie o arquivo Gruntfile.js:
+
+- A funcao "wrapper"
+- As Configurações do projeto e das tarefas
+- O carregamento dos plugins e das tarefas
+- As suas tarefas customizadas
+
+```
+/*!
+ * Nome do tema Gruntfile
+ * http://url.com
+ * Copyright 2013-2015 Empresa, Inc.
+*/
+
+module.exports = function (grunt) {
+  'use strict';
+};
+```
 
 
+O use strict é uma nova funcionalidade do ECMAScript 5, que basicamente permite-nos melhorar a qualidade do nosso código JavaScript, fazendo com que sejam lançadas excepções quando tentamos fazer algo que não deveríamos fazer, como, por exemplo, utilizar uma variável que não foi declarada, utilizar palavras reservadas no código, ou utilizar recursos da linguagem que já foram declarados obsoletos.
+
+Sem habilitarmos o modo restrito (use strict), o código abaixo é executado sem lançar qualquer excepção.
+
+```
+module.exports = function (grunt) {
+  'use strict';
+
+  // Project configuration.
+  grunt.initConfig({
+
+    // Metadata.
+    pkg: grunt.file.readJSON('package.json')
+  });
+};
+```
+
+Ela vai recebeir um objeto grunt com um metodo initConfig onde vai colocar as 
+configurações do seu projeto e das tasks.
+
+4.Agora vamos instalar os plugins
+
+4.1.Grunt Contrib Connect
+```
+npm install grunt-contrib-connect --save-dev
+```
+
+Sempre que tiver contrib é que o plugin é criado pela comunidade do Grunt.
+
+4.2.Tem que carregar o plugin e registrar as tarefas
+```
+//Carregando plugins
+  grunt.loadNpmTasks('grunt-contrib-connect');
+
+```
+```
+/*!
+ * Nome do tema Gruntfile
+ * http://url.com
+ * Copyright 2013-2015 Empresa, Inc.
+*/
+/*!
+ * Nome do tema Gruntfile
+ * http://url.com
+ * Copyright 2013-2015 Empresa, Inc.
+*/
+
+module.exports = function (grunt) {
+  'use strict';
+
+  // Project configuration.
+  grunt.initConfig({
+
+    // Metadata.
+    pkg: grunt.file.readJSON('package.json'),
+
+    //Carregando as tasks do plugin
+    connect: {
+      server: {
+        options: {
+          hostname: 'localhost',
+          port: 9000,
+          keepalive: true
+        }
+      }
+    }
+  });
+
+  //Carregando plugins
+  grunt.loadNpmTasks('grunt-contrib-connect');
+
+  //Registrando os plugins
+  grunt.registerTask('createserver', ['connect:server']);
+};
+
+```
+
+5.Rodar o plugin
+```
+grunt connect
+```
+Agora você tem um servidor rodando.
+Basta agora acessar
 Agora você já tem o comando grunt disponível no seu terminal o/
 
 
@@ -116,6 +216,8 @@ npm install grunt --save-dev
 
 
 ###Referências
+https://www.youtube.com/watch?v=2a-VXuO5LzY
+https://www.youtube.com/watch?v=NiRjkxMxWAQ
 https://www.youtube.com/watch?v=4oWPK4pdQwQ
 http://www.felipefialho.com/blog/2013/grunt-voce-deveria-estar-usando/#.VO_jGvnF9Z8
 https://www.youtube.com/watch?v=4oWPK4pdQwQ
