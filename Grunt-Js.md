@@ -35,12 +35,12 @@ Agora você já tem o comando grunt disponível no seu terminal o/
 
 
 
-###PROJETOS EXISTENTES
+##PROJETOS EXISTENTES
 
 Para projetos com o Grunt já configurado, basta você navegar até a pasta onde está localizado o arquivo package.json e executar o comando npm install. Com isso, todas as suas dependências serão instaladas e você estará apto a rodar suas tarefas no Grunt.
 
 
-###NOVOS PROJETOS
+##NOVOS PROJETOS
 
 Para novos projetos, serão executados os seguintes passos:
 
