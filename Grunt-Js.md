@@ -1,6 +1,17 @@
 ##Instalando
 Por onde começar
 
+###Verificar se existe o Grunt, Node e o NPM
+```
+npm --version
+```
+```
+grunt --version
+```
+```
+node --version
+```
+
 O Grunt precisa do Node.JS e NPM. Então primeiro baixe e instale o Node.JS: 
 
 [Node Js](http://nodejs.org/download/) 
@@ -30,6 +41,50 @@ Após isso, instale o Grunt com o comando:
 ```
 npm install -g grunt-cli
 ```
+ou
+
+```
+sudo npm install -g grunt-cli
+```
+
+Porém o grunt-cli não instala o grunt em si, o que o grunt-cli faz é rodar a versão do grunt que esta instalada no seu projeto, o que permite que você tenha varias versões do grunt instaladas na mesma máquina simultanemamente.
+
+
+
+
+Para usar o grunt nós precisamos de 2 arquivos básicos:
+O package.json e o Gruntfile.js(ou .coffee) e ambos devem ficar na pasta raiz do projeto.
+
+1.Cria o arquivo na pasta do projeto package.json ou
+```
+npm init
+```
+```
+
+{
+  "name": "hangout-grunt",
+  "version": "1.0.0",
+  "description": "Descricao",
+  "main": "index.html",
+  "scripts": {
+    "test": "grunt spec"
+  },
+  "author": "danielle",
+  "license": "BSD-2-Clause"
+}
+```
+
+2. Instalar o Grunt no seu projeto. 
+No local do projeto rode o seguinte comando:
+
+```
+npm install grunt --save-dev
+
+e não npm install -g grunt --save-dev que é globalmente
+```
+
+3.Criar o Gruntfile.js:
+
 
 Agora você já tem o comando grunt disponível no seu terminal o/
 
