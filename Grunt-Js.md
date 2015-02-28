@@ -11,26 +11,39 @@ https://www.youtube.com/playlist?list=PLEDbaVSIL58OIafQDic0A_eeGnlsRjKI-
 ##Instalando
 Por onde começar
 
-O Grunt precisa do Node.JS e NPM. Então primeiro baixe e instale o Node.JS: http://nodejs.org/download/
+O Grunt precisa do Node.JS e NPM. Então primeiro baixe e instale o Node.JS: 
+
+[Node Js](http://nodejs.org/download/) 
 
 Não tem segredo. Se você já tinha o Grunt instalado, remova-o com o comando abaixo no Terminal:
 
+```
 npm uninstall -g grunt
+```
+
+Verifique se existe uma versão anterior do Grunt com o comando:
+
+```
+grunt v
+
+```
+
+
 Se por acaso você não tiver permissão para desinstalar, provavelmente vai precisar usar o sudo:
 
+```
 sudo npm uninstall -g grunt
+```
+
 Após isso, instale o Grunt com o comando: 
 
+```
 npm install -g grunt-cli
- Agora você já tem o comando grunt disponível no seu terminal o/
+```
+
+Agora você já tem o comando grunt disponível no seu terminal o/
 
 
-Para instalar o Grunt CLI em nossa máquina, executamos os seguintes passos:
-
-Instalação do Node: http://www.nodejs.org
-Instalação do Grunt CLI: npm install -g grunt-cli (verifique se existe uma versão anterior do Grunt com o comando grunt v).
-
-Importante: caso possua uma versão antiga do Grunt, recomenda-se que seja removida com o comando npm uninstall -g grunt antes de realizar uma nova instalação. É possível verificar se o Grunt está instalado na sua máquina com o comando grunt -v.
 
 PROJETOS EXISTENTES
 
