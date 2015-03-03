@@ -12,14 +12,18 @@ Contribuições são bem vindas.
 * [Bernard De Luna](http://bernarddeluna.com/)
 * [Da2k Blog](http://blog.da2k.com.br/)
 * [Daniel Filho](http://damniel.com/)
+* [DAVIDSON FELLIPE](http://fellipe.com/blog/)
 * [Diogo Moretti](http://diogo.nu/)
+* [Diogo Moretti](http://eshiota.com/)
 * [Eduardo Matos](http://eduardomatos.me/)
 * [Eric Douglas](http://ericdouglas.github.io/)
 * [Felipe Fialho](http://www.felipefialho.com/) 
 * [Front End Brasil](http://www.frontendbrasil.com.br/)
 * [Gabriel Carvalho](http://www.carvalhoweb.com/)
+* [Hugo Bessa](http://www.hugobessa.com.br/)
 * [Jaydson](http://jaydson.org/)
 * [Jean Carlo Emer](http://jcemer.com/)
+
 * [Lázaro Alvarenga](http://alvarenga.herokuapp.com/)
 * [Leandro Oriente](http://leandrooriente.com/)
 * [Loop Infinito](http://loopinfinito.com.br/)
@@ -39,7 +43,7 @@ Contribuições são bem vindas.
 * [Willian Justen](http://willianjusten.com.br/)
 
 ## Front-End (EN) 
-
+* [Addyosmani](http://addyosmani.com/blog/)
 * [A List Apart](http://alistapart.com/)
 * [Brad Frost Web](http://bradfrostweb.com/)
 * [Codrops](http://tympanus.net/codrops)
@@ -48,11 +52,18 @@ Contribuições são bem vindas.
 * [DailyJS](http://dailyjs.com/)
 * [David Walsh](http://davidwalsh.name/)
 * [DevDocs](http://devdocs.io/)
+
 * [Lessmilk](http://blog.lessmilk.com/)
 * [Paul Irish](http://paulirish.com/)
 * [Smashing Magazine](http://www.smashingmagazine.com/)
 * [CSS Wizardry](http://csswizardry.com/)
 * [Flippin Awesome!](http://flippinawesome.org/category/web/)
+
+## JAVASCRIPT (US)
+http://davidwalsh.name/
+http://rmurphey.com/
+
+
 
 ## UX (BR)
 
@@ -63,3 +74,9 @@ Contribuições são bem vindas.
 
 ## ACESSIBILIDADE
 * [roles](http://heydonworks.com/practical_aria_examples/)
+
+
+## DEV (BR)
+* [Fabio Akita](http://www.akitaonrails.com/)
+
+## UX (BR)
