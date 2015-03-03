@@ -1,7 +1,8 @@
 ##Instalando
 Por onde começar
 
-###Verificar se existe o Grunt, Node e o NPM
+
+
 ```
 npm --version
 ```
@@ -193,9 +194,23 @@ Basta agora acessar
 
 
 ###Grunt Contrib Compass
-(https://www.npmjs.com/package/grunt-contrib-compass)
+(https://github.com/gruntjs/grunt-contrib-compass)
 
 É necessário que você tenha o Ruby, Compass e o Sass instalado na sua maquina.
+
+
+###Verificar se existe o Grunt, Node e o NPM
+
+(http://rubyinstaller.org/downloads/)
+```
+gem install compass
+gem install sass
+```
+```
+ruby -v
+
+```
+
 
 ```
 npm install grunt-contrib-compass --save-dev
@@ -203,6 +218,7 @@ npm install grunt-contrib-compass --save-dev
 ```
 grunt.loadNpmTasks('grunt-contrib-compass');
 ```
+
 
 
 ##PROJETOS EXISTENTES
