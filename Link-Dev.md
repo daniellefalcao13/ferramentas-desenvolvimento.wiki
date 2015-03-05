@@ -23,7 +23,6 @@ Contribuições são bem vindas.
 * [Hugo Bessa](http://www.hugobessa.com.br/)
 * [Jaydson](http://jaydson.org/)
 * [Jean Carlo Emer](http://jcemer.com/)
-
 * [Lázaro Alvarenga](http://alvarenga.herokuapp.com/)
 * [Leandro Oriente](http://leandrooriente.com/)
 * [Loop Infinito](http://loopinfinito.com.br/)
@@ -41,8 +40,12 @@ Contribuições são bem vindas.
 * [Zeno Rocha](http://zenorocha.com/blog)
 * [Zone Of Front-Enders](http://zofe.com.br/)
 * [Willian Justen](http://willianjusten.com.br/)
+* [blog.openshift](https://blog.openshift.com)
+
+
 
 ## Front-End (EN) 
+
 * [Addyosmani](http://addyosmani.com/blog/)
 * [A List Apart](http://alistapart.com/)
 * [Brad Frost Web](http://bradfrostweb.com/)
@@ -52,7 +55,7 @@ Contribuições são bem vindas.
 * [DailyJS](http://dailyjs.com/)
 * [David Walsh](http://davidwalsh.name/)
 * [DevDocs](http://devdocs.io/)
-
+* [ryan](http://ryanchristiani.com/page/2/)
 * [Lessmilk](http://blog.lessmilk.com/)
 * [Paul Irish](http://paulirish.com/)
 * [Smashing Magazine](http://www.smashingmagazine.com/)
