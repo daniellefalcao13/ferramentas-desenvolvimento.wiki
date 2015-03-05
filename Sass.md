@@ -30,3 +30,26 @@ sass --watch .
 
 <body>
 ```
+
+
+##CSS Extensions
+
+
+```
+#main p {
+  color: #00ff00;
+  width: 97%;
+
+  .redbox {
+    background-color: #ff0000;
+    color: #000000;
+  }
+}
+```
+
+is compiled to:
+```
+```
+```
+```
+```
