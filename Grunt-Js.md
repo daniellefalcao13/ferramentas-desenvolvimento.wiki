@@ -247,6 +247,19 @@ npm install grunt --save-dev
 
 
 ###Referências
+https://www.playleets.com/watch/4oWPK4pdQwQ/devcast-automao-de-tarefas-com-gruntjs.html
+https://www.youtube.com/watch?v=LnLywobBB5U
+https://github.com/jrcryer/grunt-pagespeed
+https://www.npmjs.com/package/grunt-pagespeed
+http://www.hugobessa.com.br/posts/browsersync-browsers-sincronizados/
+https://github.com/vitorbritto/skeleton/tree/master/template
+https://github.com/mktvirtual/gruntfile/blob/master/Gruntfile.js
+http://www.vitorbritto.com.br/blog/testes-sincronizados-entre-dispositivos-moveis/
+https://www.youtube.com/watch?v=4oWPK4pdQwQ&utm_source=devfreecasts&utm_medium=medium&utm_campaign=DevFreeCasts
+https://www.youtube.com/watch?v=bntNYzCrzvE
+http://build-podcast.com/gruntjs/
+http://www.devcasts.io/p/setting-up-grunt-to-build-an-emberjs-application/
+http://adrianmejia.com/blog/2014/10/07/grunt-js-tutorial-from-beginner-to-ninja/
 http://24ways.org/2013/grunt-is-not-weird-and-hard/
 https://css-tricks.com/video-screencasts/130-first-moments-grunt/
 https://www.youtube.com/watch?v=2a-VXuO5LzY
