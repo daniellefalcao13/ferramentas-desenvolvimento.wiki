@@ -11,7 +11,9 @@ No diretório rode o comando.
 sass --watch .
 ```
 
-###Header
+###Header + Modernizr
+(http://modernizr.com/downloads/modernizr-latest.js)
+
 ```
 <!DOCTYPE html>
 <html lang="pt">
