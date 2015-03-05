@@ -247,6 +247,7 @@ npm install grunt --save-dev
 
 
 ###Referências
+https://css-tricks.com/video-screencasts/130-first-moments-grunt/
 https://www.youtube.com/watch?v=2a-VXuO5LzY
 https://www.youtube.com/watch?v=NiRjkxMxWAQ
 https://www.youtube.com/watch?v=4oWPK4pdQwQ
