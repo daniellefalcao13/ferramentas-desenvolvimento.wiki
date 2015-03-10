@@ -57,6 +57,13 @@ If you need resources to learn about front-end performance here is the best plac
 * [PageSpeed](https://developers.google.com/speed/pagespeed/)
 * [WebPageTest](http://www.webpagetest.org/)
 
+### Google
+* [Web Master Tools](https://www.google.com/webmasters/tools)
+* [Google Analytics](http://www.google.com/analytics/)
+* [Google Tag Manager](http://www.google.com.br/tagmanager/)
+* [Tag Assistant (by Google)](https://chrome.google.com/webstore/detail/tag-assistant-by-google/kejbdjndbnbjgmefkgdddjlbokphdefk)
+
+
 ## HTML
 
 ### 28 - Avoid inline code
