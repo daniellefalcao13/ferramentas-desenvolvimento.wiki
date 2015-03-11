@@ -22,6 +22,7 @@ If you need resources to learn about front-end performance here is the best plac
 * [Simple Custom Post Order](https://wordpress.org/plugins/simple-custom-post-order/)
 * [meta-box](https://wordpress.org/plugins/meta-box/)
 * [Category Order and Taxonomy Terms Order] (https://wordpress.org/plugins/taxonomy-terms-order/)
+* [Exportar usuários para CSV] (https://wordpress.org/plugins/export-users-to-csv/)
 
 ### CSS
 * [Gradient Animator]( http://www.gradient-animator.com/ )
