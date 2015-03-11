@@ -30,6 +30,7 @@ If you need resources to learn about front-end performance here is the best plac
 ### IMAGES
 
 * [500px](https://prime.500px.com)
+* [Lorem Pixel](http://lorempixel.com/)
 
 ### Books
 
