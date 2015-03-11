@@ -63,6 +63,9 @@ If you need resources to learn about front-end performance here is the best plac
 * [Google Tag Manager](http://www.google.com.br/tagmanager/)
 * [Tag Assistant (by Google)](https://chrome.google.com/webstore/detail/tag-assistant-by-google/kejbdjndbnbjgmefkgdddjlbokphdefk)
 
+## TEMPLATES SITES 
+* [One Page Love](https://onepagelove.com/tag/flat-design)
+
 
 ## HTML
 
