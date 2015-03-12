@@ -67,6 +67,8 @@ If you need resources to learn about front-end performance here is the best plac
 
 ## TEMPLATES SITES 
 * [One Page Love](https://onepagelove.com/tag/flat-design)
+* [the best designs](https://www.thebestdesigns.com)
+* [html5up](http://html5up.net/)
 
 
 ## HTML
