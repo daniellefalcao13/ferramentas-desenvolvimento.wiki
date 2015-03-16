@@ -6,8 +6,7 @@ eventos.infnet.com.br -O infnet promove eventos gratuitos muito bons
 superlogica.com -Eles tem um blog com conteudos incríveis e sempre que podem eles fazem palestras online sobre diversos assuntos.
 https://medium.com/brasil/trezentas-coisas-gratuitas-e-sensacionais-para-empreendedores-e-startups-4d054afd6395 - 300 ferramentas gratuitas para startups e empreededores.
 
-Empresas, Consultorias e Agências de Inovação - Rafael Crespo
-
+Empresas, Consultorias e Agências de Inovação - 
 http://www.frogdesign.com/
 
 
@@ -39,7 +38,7 @@ http://www.whirlpool.com.br/
 
 http://www.ideo.com/
 
-Livros sobre a temática Inovação, Empreendedorismo, Startup: (Rafael Crespo)
+Livros sobre a temática Inovação, Empreendedorismo, Startup: 
 
 Where good ideas come from? - Steve Johnson
 http://www.amazon.com/Where.../dp/1594485380/ref=asap_bc...
@@ -59,7 +58,7 @@ Praticamente uma pós gratuita em gestão da inovação(Video Aula)
 
 http://nagi-pro.poli.usp.br/course/view.php?id=2
 
-Mais algumas empresas pra ficar de olho (algumas brasileiras)|Rafael Crespo|
+Mais algumas empresas pra ficar de olho (algumas brasileiras)
 
 http://pure-insight.com/
 
