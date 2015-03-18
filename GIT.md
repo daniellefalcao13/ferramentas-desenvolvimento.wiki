@@ -1,15 +1,5 @@
-(http://git-scm.com/docs)
 
-(https://www.atlassian.com/git/tutorials/comparing-workflows/centralized-workflow)
-
-(http://rogerdudler.github.io/git-guide/index.pt_BR.html)
-
-(http://mariomoraesneto.blogspot.com.br/2012/11/git-dicas-basicas-e-praticas.html)
-
-
-
-
-### 1 - CONFIGURACAO INICIAL DO GIT
+### 1 - CONFIGURAÇÃO INICIAL DO GIT
 * ABRE O BASH
 
 * CADASTRE SEU USUARIO
@@ -20,7 +10,7 @@ git config --global user.name "Danielle Falcao"
 * CADASTRE SEU EMAIL
 
 ```
-git config --global user.email "contato.danifalcao@gmail.com.br"
+git config --global user.email "contato@gmail.com.br"
 ```
 
 
@@ -262,3 +252,11 @@ exit
 ```
 q
 ```
+
+
+### Referências
+(http://git-scm.com/docs)
+(http://git-scm.com/book/pt-br/v1/Primeiros-passos)
+(https://www.atlassian.com/git/tutorials/comparing-workflows/centralized-workflow)
+(http://rogerdudler.github.io/git-guide/index.pt_BR.html)
+(http://mariomoraesneto.blogspot.com.br/2012/11/git-dicas-basicas-e-praticas.html)
