@@ -29,8 +29,8 @@ git config --global user.email "contato.danifalcao@gmail.com.br"
 * clique em propriedades e altere o endereco "Iniciar em"
 
 
-## 2 - Iniciando o GIT
-//Inicie o comando na pasta do seu repositorio
+## 2 - criando um novo repositório
+//Inicie o comando na pasta do seu repositório
 ```
 git init
 ```
@@ -50,8 +50,20 @@ git status
 ## 5 - Enviar os arquivos para o repositório
 ```
 git commit -m "entra a mensagem aqui"
+git push origin master
 ```
 //depois de adicionado vc tem que mandar os arquivos para o repositório
+
+Altere master para qualquer ramo (branch) desejado, enviando suas alterações para ele. 
+
+Se você não clonou um repositório existente e quer conectar seu repositório a um servidor remoto, você deve adicioná-lo com
+```
+git remote add origin <servidor>
+```
+Agora você é capaz de enviar suas alterações para o servidor remoto selecionado.
+
+
+
 
 ## 6 - Colocar um arquivo que você não quer ter as versões controladas
 //readme.txt
@@ -193,21 +205,29 @@ git checkout nomebranch
 //para  criar e colocar os arquivos na determinada branch
 ```
 git checkout -b nomebranch
+git add .
+git commit -m "arquivo para testes da parte2"
 
 ```
 
 
 ## 25 - Para voce mescar as alteracoes da branch com o master
-
+//voce no ambiente master da este commit
 ```
-git merge nomebranch
+git checkout master
+git merge --no-ff nomebranch
+git push origin master:parte2
 
 //A opção –no-ff é utilizada para forçar a criação de um commit, sem ela o merge não cria commit e fica mais difícil recuperar o código anterior.
 git merge --no-ff nomebranch 
 
 
 ```
-//voce no ambiente master da este commit
+
+//git push origin master:parte2
+
+O formato é o seguinte git push repositorioRemoto nomeLocalDoBranch:nomeRemotoDoBranch, assim dá para enviar com um nome diferente se quiser.
+
 
 
 ```
