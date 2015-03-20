@@ -31,6 +31,12 @@ git add nomearquivo.txt
 git add *.txt
 git add .
 ```
+```
+$ git add *.c
+$ git add README
+$ git commit -m 'initial project version'
+```
+
 
 ## 4 - Para saber os status
 ```
