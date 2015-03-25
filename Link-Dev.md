@@ -6,7 +6,7 @@ Abaixo uma lista de blogs e sites úteis para desenvolvedores Front-End.
 Contribuições são bem vindas.
 
 ## Front-End (BR)
-
+* [Desenvolvimento para web](http://desenvolvimentoparaweb.com/categoria/javascript/)
 * [Alan Hoffmeister](http://alanhoff.com/)
 * [Anderson Aguiar](http://andersonaguiar.com.br/)
 * [Bernard De Luna](http://bernarddeluna.com/)
