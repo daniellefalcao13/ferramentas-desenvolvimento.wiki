@@ -3,6 +3,12 @@
 If you need resources to learn about front-end performance here is the best place.
 
 
+## Teste Logica 
+(http://dojopuzzles.com/)
+(https://algorithmia.com/algorithms)
+(https://codefights.com/)
+
+
 ## General
 
 * [Flipboard](https://flipboard.com/)
