@@ -52,6 +52,7 @@ If you need resources to learn about front-end performance here is the best plac
 * [FrontEnd Development Guidelines](http://taitems.github.com/Front-End-Development-Guidelines/)
 * [Front-end performance for web designers and front-end developers](http://csswizardry.com/2013/01/front-end-performance-for-web-designers-and-front-end-developers/)
 * [Performance Calendar](http://calendar.perfplanet.com/2012/)
+* [Google Developers](https://developers.google.com/webmasters/mobile-sites/?hl=pt-BR)
 
 ### People
 
