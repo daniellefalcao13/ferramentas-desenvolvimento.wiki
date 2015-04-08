@@ -4,9 +4,15 @@ If you need resources to learn about front-end performance here is the best plac
 
 
 ## Teste Logica 
-(http://dojopuzzles.com/)
-(https://algorithmia.com/algorithms)
-(https://codefights.com/)
+
+* [Dojo](http://dojopuzzles.com/)
+* [Algorithmia](https://algorithmia.com/algorithms)
+* [Codefights](https://codefights.com/)
+
+
+## Inglês
+
+* [Canal Youtube Ingles](https://www.youtube.com/user/JuliaJulieJolie/)
 
 
 ## General
