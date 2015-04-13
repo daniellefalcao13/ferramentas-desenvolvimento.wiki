@@ -16,6 +16,7 @@ Contribuições são bem vindas.
 * [Diogo Moretti](http://diogo.nu/)
 * [Diogo Moretti](http://eshiota.com/)
 * [Eduardo Matos](http://eduardomatos.me/)
+* [Hemerson Vianna](http://hemersonvianna.com/)
 * [Eric Douglas](http://ericdouglas.github.io/)
 * [Felipe Fialho](http://www.felipefialho.com/) 
 * [Front End Brasil](http://www.frontendbrasil.com.br/)
