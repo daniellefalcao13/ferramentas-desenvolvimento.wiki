@@ -25,6 +25,7 @@ Contribuições são bem vindas.
 * [Jaydson](http://jaydson.org/)
 * [Jean Carlo Emer](http://jcemer.com/)
 * [Lázaro Alvarenga](http://alvarenga.herokuapp.com/)
+* [Leo Beto Souza](http://leobetosouza.com.br/)
 * [Leandro Oriente](http://leandrooriente.com/)
 * [Loop Infinito](http://loopinfinito.com.br/)
 * [Maujor](http://www.maujor.com/)
