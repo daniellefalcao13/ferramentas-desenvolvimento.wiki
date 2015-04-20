@@ -258,7 +258,16 @@ exit
 ```
 q
 ```
+## Ver os logs
+```
+git log --oneline 
+git log --oneline --graph --decorate --all
+```
 
+## Clonar o projeto e pegar as pastas internas
+```
+git clone linkdoprojeto nomedapastavisivel --recursive
+```
 
 ### Referências
 (http://git-scm.com/docs)
