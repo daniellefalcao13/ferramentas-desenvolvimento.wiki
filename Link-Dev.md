@@ -88,3 +88,10 @@ http://rmurphey.com/
 * [Fabio Akita](http://www.akitaonrails.com/)
 
 ## UX (BR)
+
+## SEO
+* [http://cutroni.com/](http://cutroni.com/)
+* [www.quicksprout.com](www.quicksprout.com)
+* [http://www.ppchero.com/](http://www.ppchero.com/)
+* [http://www.searchenginejournal.com/](http://www.searchenginejournal.com/)
+* []()
