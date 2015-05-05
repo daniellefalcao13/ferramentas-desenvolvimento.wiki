@@ -1,3 +1,5 @@
 * [Mbaraka](http://www.mbaraka.com.br/)
 * [Hindu](https://www.facebook.com/hinduzidos?fref=ts)
 * [Caderninho da Bel](https://www.youtube.com/user/caderninhodabel)
+* [empreendedor-linkado](http://landing.empreendedor-linkado.com.br/templates-magicos/)
+* [victor damasio](http://www.victordamasio.com/africa/)
