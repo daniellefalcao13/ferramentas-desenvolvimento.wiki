@@ -248,6 +248,8 @@ git add -u
 ```
 Clear
 ```
+## 28-1 -Sair editor de texto 
+```
 
 ## 29 - Sair
 ```
