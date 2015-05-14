@@ -250,6 +250,12 @@ Clear
 ```
 ## 28-1 -Sair editor de texto 
 ```
+Para salvar e sair
+:wq
+
+Para sair somente
+:q!
+```
 
 ## 29 - Sair
 ```
@@ -270,6 +276,15 @@ git log --oneline --graph --decorate --all
 ```
 git clone linkdoprojeto nomedapastavisivel --recursive
 ```
+
+## Git Stash
+```
+git stash
+
+Puxa o último e aplica
+git stash apply
+```
+
 
 ### Referências
 [http://git-scm.com/docs](http://git-scm.com/docs)
