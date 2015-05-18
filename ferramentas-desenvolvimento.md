@@ -3,20 +3,19 @@
 If you need resources to learn about front-end performance here is the best place.
 
 
-## Teste Logica 
-
+### Teste Logica 
 * [Dojo](http://dojopuzzles.com/)
 * [Algorithmia](https://algorithmia.com/algorithms)
 * [Codefights](https://codefights.com/)
 
+### Gravar tela 
+* [screen castify](https://www.screencastify.com/)
 
-## Inglês
-
+### Inglês
 * [Canal Youtube Ingles](https://www.youtube.com/user/JuliaJulieJolie/)
 
 
-## General
-
+### General
 * [Flipboard](https://flipboard.com/)
 * [getpocket](http://getpocket.com/a/queue/)
 * [perfil social linkedin](https://branded.me/)
