@@ -65,6 +65,7 @@ Contribuições são bem vindas.
 * [CSS Wizardry](http://csswizardry.com/)
 
 ## BLOGS
+* [tuts up](http://www.tutsup.com/)
 * [Flippin Awesome!](http://flippinawesome.org/category/web/)
 * [24ways](http://24ways.org/2013/get-started-with-github-pages/)
 
