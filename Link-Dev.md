@@ -73,7 +73,8 @@ Contribuições são bem vindas.
 http://davidwalsh.name/
 http://rmurphey.com/
 
-
+## (US)
+* [sitepoint](http://www.sitepoint.com/html-css/)
 
 ## UX (BR)
 
