@@ -38,6 +38,12 @@ If you need resources to learn about front-end performance here is the best plac
 ### CSS
 * [Gradient Animator]( http://www.gradient-animator.com/ )
 
+### SVG
+
+* [Font-Awesome](fortawesome.github.io/Font-Awesome/)
+* [fontello](fontello.com)
+* [data uri](http://dopiaza.org/tools/datauri)
+
 ### IMAGES
 
 * [500px](https://prime.500px.com)
