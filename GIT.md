@@ -238,6 +238,11 @@ git branch -d nomebranch
 $ git pull
 ```
 
+## 26.1 - Atualizar repositório local colocando os comitts atras do ambiente local
+```
+$ git pull --rebase
+```
+
 ## 27 - Remover arquivos excluídos
 ```
 git add -u
