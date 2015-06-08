@@ -289,8 +289,18 @@ git stash
 Puxa o último e aplica
 git stash apply
 ```
-
-
+## Submodulos 
+```
+Quando tiver submodulo no projeto tem que inicializar e depois dar update
+git submodule init
+git submodule update
+```
+## Grunt
+```
+Quando você precisar forçar uma tarefa.
+Se o grunt parar numa tarefa, ele continua mesmo assim.
+grunt --force
+```
 ### Referências
 [http://git-scm.com/docs](http://git-scm.com/docs)
 
