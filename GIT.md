@@ -289,6 +289,9 @@ git stash
 Puxa o último e aplica
 git stash apply
 ```
+
+## Git branch -vv
+
 ## Submodulos 
 ```
 Quando tiver submodulo no projeto tem que inicializar e depois dar update
