@@ -20,6 +20,9 @@ If you need resources to learn about front-end performance here is the best plac
 * [getpocket](http://getpocket.com/a/queue/)
 * [perfil social linkedin](https://branded.me/)
 
+### Email Marketing
+* [Ferramenta de Teste de Email](https://putsmail.com/tests/new)
+
 ### Wordpress Plugins
 * [Contact Form 7](https://wordpress.org/plugins/contact-form-7/)
 * [Contact Form DB](https://wordpress.org/plugins/contact-form-7-to-database-extension/)
