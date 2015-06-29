@@ -304,7 +304,7 @@ Quando você precisar forçar uma tarefa.
 Se o grunt parar numa tarefa, ele continua mesmo assim.
 grunt --force
 ```
-
+```
 1 Criar um branch a partir de DEV no Bitbucket
 2 git submodule 
 3 git submodule --recursive
@@ -314,7 +314,7 @@ grunt --force
 7 git commit -m "dfsdf"
 8 git push origin feature/2015_branch 
 9 vai no bitbucket e create pull request a partir de DEV
-
+```
 
 
 
