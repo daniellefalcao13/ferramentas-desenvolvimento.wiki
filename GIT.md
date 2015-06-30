@@ -315,6 +315,7 @@ grunt --force
 8 git push origin feature/2015_branch 
 9 vai no bitbucket e create pull request a partir de DEV
 10 git branch -a git 
+git fetch -p
 ```
 
 
