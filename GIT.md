@@ -307,13 +307,14 @@ grunt --force
 ```
 1 Criar um branch a partir de DEV no Bitbucket
 2 git submodule 
-3 git submodule --recursive
+3 git fetch
 4 git checkout dev 
 5 git checkout -b feature/2015_branch origin/feature/2015_branch
 6 git add .
 7 git commit -m "dfsdf"
 8 git push origin feature/2015_branch 
 9 vai no bitbucket e create pull request a partir de DEV
+10 git branch -a git 
 ```
 
 
