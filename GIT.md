@@ -305,11 +305,13 @@ Se o grunt parar numa tarefa, ele continua mesmo assim.
 grunt --force
 ```
 ```
-1 Criar um branch a partir de DEV no Bitbucket
-2 git submodule 
-3 git fetch
+1 Criar um branch a partir de DEV no Bitbucket  - dentro de dev - git checkout -b <nome da branch> 
+2 git submodule init
+2.1 git submodule update se for clonar coloca  git clone <repositorio> --recursive
+3 git fetch 
 4 git checkout dev 
 5 git checkout -b feature/2015_branch origin/feature/2015_branch
+5 git checkout <nome do branch remoto>
 6 git add .
 7 git commit -m "dfsdf"
 8 git push origin feature/2015_branch 
@@ -317,8 +319,11 @@ grunt --force
 10 git branch -a git 
 git fetch -p
 ```
+```
+Deleted Local Branch
+$ git branch -D bugfix
 
-
+```
 
 ### Referências
 [http://git-scm.com/docs](http://git-scm.com/docs)
