@@ -44,8 +44,10 @@ If you need resources to learn about front-end performance here is the best plac
 ### SVG
 
 * [Font-Awesome](fortawesome.github.io/Font-Awesome/)
-* [fontello](fontello.com)
+* [fontello](http://fontello.com)
 * [data uri](http://dopiaza.org/tools/datauri)
+* [icomoon](https://icomoon.io/app/#/select)
+
 
 ### IMAGES
 
