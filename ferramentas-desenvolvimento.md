@@ -14,6 +14,8 @@ If you need resources to learn about front-end performance here is the best plac
 ### Inglês
 * [Canal Youtube Ingles](https://www.youtube.com/user/JuliaJulieJolie/)
 
+### Google
+* [Google Developers](https://developers.google.com/products/)
 
 ### General
 * [Flipboard](https://flipboard.com/)
