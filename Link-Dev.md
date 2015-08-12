@@ -4,6 +4,9 @@ Front-End Feed List (pt-BR)
 Abaixo uma lista de blogs e sites úteis para desenvolvedores Front-End. 
 
 Contribuições são bem vindas.
+## Usabilidade (BR)
+* [Euripedes Magalhães](http://euripedes.com.br/)
+
 
 ## Front-End (BR)
 * [http://dmanfroi.com.br](http://dmanfroi.com.br)
@@ -98,4 +101,9 @@ http://rmurphey.com/
 * [www.quicksprout.com](www.quicksprout.com)
 * [http://www.ppchero.com/](http://www.ppchero.com/)
 * [http://www.searchenginejournal.com/](http://www.searchenginejournal.com/)
+* [http://blog.seomarketing.com.br/](http://blog.seomarketing.com.br/)
+* [http://www.seomaster.com.br/blog/author/htrannin/](http://www.seomaster.com.br/blog/author/htrannin/)
+* [http://www.conversion.com.br/blog/author/diego/](http://www.conversion.com.br/blog/author/diego/)
+* []()
+* []()
 * []()
