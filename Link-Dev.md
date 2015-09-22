@@ -8,6 +8,11 @@ Contribuições são bem vindas.
 * [Euripedes Magalhães](http://euripedes.com.br/)
 
 
+## Metricas
+* [](http://www.simoahava.com/gtm-tips/add-the-event-key-to-datalayer-pushes/)
+* [](http://abhishek-tiwari.com/post/event-tracking-with-data-layer-and-data-attributes)
+* [](https://blog.kissmetrics.com/events-in-google-tag-manager/)
+
 ## Front-End (BR)
 * [http://dmanfroi.com.br](http://dmanfroi.com.br)
 * [Desenvolvimento para web](http://desenvolvimentoparaweb.com/categoria/javascript/)
