@@ -6,6 +6,8 @@ If you need resources to learn about front-end performance here is the best plac
 
 ### Acessibilidade
 * [dasilva](http://dasilva.org.br)
+* [sidar](http://www.sidar.org/hera/)
+
 
 ### Teste Logica 
 * [Dojo](http://dojopuzzles.com/)
