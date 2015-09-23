@@ -3,6 +3,10 @@
 If you need resources to learn about front-end performance here is the best place.
 
 
+
+### Acessibilidade
+* [dasilva](http://dasilva.org.br)
+
 ### Teste Logica 
 * [Dojo](http://dojopuzzles.com/)
 * [Algorithmia](https://algorithmia.com/algorithms)
