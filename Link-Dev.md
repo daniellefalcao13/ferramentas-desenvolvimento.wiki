@@ -9,9 +9,10 @@ Contribuições são bem vindas.
 
 
 ## Metricas
-* [](http://www.simoahava.com/gtm-tips/add-the-event-key-to-datalayer-pushes/)
-* [](http://abhishek-tiwari.com/post/event-tracking-with-data-layer-and-data-attributes)
-* [](https://blog.kissmetrics.com/events-in-google-tag-manager/)
+* [simoahava](http://www.simoahava.com/gtm-tips/add-the-event-key-to-datalayer-pushes/)
+* [abhishek-](http://abhishek-tiwari.com/post/event-tracking-with-data-layer-and-data-attributes)
+* [kissmetrics](https://blog.kissmetrics.com/events-in-google-tag-manager/)
+* [schema-markup](http://searchengineland.com/schema-markup-structured-data-seo-opportunities-site-type-231077)
 
 ## Front-End (BR)
 * [http://dmanfroi.com.br](http://dmanfroi.com.br)
