@@ -17,6 +17,7 @@ Contribuições são bem vindas.
 * [abhishek-](http://abhishek-tiwari.com/post/event-tracking-with-data-layer-and-data-attributes)
 * [kissmetrics](https://blog.kissmetrics.com/events-in-google-tag-manager/)
 * [schema-markup](http://searchengineland.com/schema-markup-structured-data-seo-opportunities-site-type-231077)
+* [cutroni](http://cutroni.com/blog/2013/07/16/google-analytics-segmentation/)
 
 ## Front-End (BR)
 * [http://dmanfroi.com.br](http://dmanfroi.com.br)
