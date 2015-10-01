@@ -4,6 +4,10 @@ Front-End Feed List (pt-BR)
 Abaixo uma lista de blogs e sites úteis para desenvolvedores Front-End. 
 
 Contribuições são bem vindas.
+
+## Design
+* [deviantart](http://www.deviantart.com/)
+
 ## Usabilidade (BR)
 * [Euripedes Magalhães](http://euripedes.com.br/)
 
