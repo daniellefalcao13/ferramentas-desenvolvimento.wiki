@@ -3,6 +3,7 @@
 If you need resources to learn about front-end performance here is the best place.
 
 
+* [caniuse](http://caniuse.com/)
 
 ### Acessibilidade
 * [dasilva](http://dasilva.org.br)
