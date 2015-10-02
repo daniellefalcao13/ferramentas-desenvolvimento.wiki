@@ -63,6 +63,7 @@ Contribuições são bem vindas.
 
 ## Front-End (EN) 
 
+* [toddmotto](http://toddmotto.com/page3/)
 * [Addyosmani](http://addyosmani.com/blog/)
 * [A List Apart](http://alistapart.com/)
 * [Brad Frost Web](http://bradfrostweb.com/)
