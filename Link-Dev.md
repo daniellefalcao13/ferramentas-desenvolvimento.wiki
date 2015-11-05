@@ -105,6 +105,7 @@ http://rmurphey.com/
 
 ## DEV (BR)
 * [Fabio Akita](http://www.akitaonrails.com/)
+* [stoimen.com](http://www.stoimen.com/blog/2010/04/20/how-to-sanitize-user-input-in-php/)
 
 ## UX (BR)
 
