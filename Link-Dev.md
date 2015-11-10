@@ -3,6 +3,11 @@ Videos
 * [cerebrobr](https://github.com/cerebrobr/apresentacoes)
 https://uptodate.frontendrescue.org/pt/
 http://oswaldoacauan.github.io/keep-up-to-date-brazuca/
+https://css-tricks.com/video-screencasts/127-basics-of-javascript-templating/
+http://blog.millermedeiros.com/tag/javascript/
+https://davidwalsh.name/
+
+
 
 Front-End Feed List (pt-BR)
 =========
