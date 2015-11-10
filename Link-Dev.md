@@ -80,6 +80,9 @@ Contribuições são bem vindas.
 * [Smashing Magazine](http://www.smashingmagazine.com/)
 * [CSS Wizardry](http://csswizardry.com/)
 
+
+* [millermedeiros](http://blog.millermedeiros.com/tag/javascript/)
+
 ## BLOGS
 * [tuts up](http://www.tutsup.com/)
 * [Flippin Awesome!](http://flippinawesome.org/category/web/)
