@@ -20,6 +20,7 @@ Contribuições são bem vindas.
 * [cutroni](http://cutroni.com/blog/2013/07/16/google-analytics-segmentation/)
 
 ## Front-End (BR)
+* [http://clovisdasilvaneto.github.io/blog/](http://clovisdasilvaneto.github.io/blog/)
 * [http://dmanfroi.com.br](http://dmanfroi.com.br)
 * [Desenvolvimento para web](http://desenvolvimentoparaweb.com/categoria/javascript/)
 * [Alan Hoffmeister](http://alanhoff.com/)
