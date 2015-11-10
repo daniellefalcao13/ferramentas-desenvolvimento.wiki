@@ -60,6 +60,11 @@ Contribuições são bem vindas.
 * [Willian Justen](http://willianjusten.com.br/)
 * [blog.openshift](https://blog.openshift.com)
 
+http://caiogondim.com/
+http://nandovieira.com/
+http://loopinfinito.com.br/
+http://eshiota.com/
+
 
 
 ## Front-End (EN) 
