@@ -1,7 +1,8 @@
 Videos
 =========
 * [cerebrobr](https://github.com/cerebrobr/apresentacoes)
-
+https://uptodate.frontendrescue.org/pt/
+http://oswaldoacauan.github.io/keep-up-to-date-brazuca/
 
 Front-End Feed List (pt-BR)
 =========
