@@ -1,3 +1,83 @@
+# Variaveis
+# Tipos de Dados
+# Operadores
+# Funções
+## A função parseInt() e parseFloat()
+## Função escape() e unescape() 
+## A função isNaN()
+## Funções criadas pelo usuário
+
+## Exercício
+### Faça um programa que 4 valores, calcule o quadrado de cada um, some todos os resultados e mostre o resultado final.
+```
+aqui
+```
+
+### Faça um algoritmo que leia 4 notas e informe a média deles.
+```
+aqui
+```
+
+### Faça um programa para calcular o estoque médio de uma peça, sendo informado o estoque mínimo e o estoque máximo.
+```
+aqui
+```
+
+### Construa um algoritmo com uma função que leia a cotação do dólar, leia os valores em dólar, converta esse valor para real e mostre o resultado.
+```
+aqui
+```
+
+### Construa um algoritmo para pagamento de comissão de vendedores de peças, levando em consideração que sua comissão será de 5% do total da venda e que você tem os seguintes dados: preço unitário da peça e quantidade vendida.
+```
+aqui
+```
+
+# Expressões Condicionais – estruturas de teste
+## if... else
+
+# Expressões Seletoras
+## switch
+
+## Exercício
+### João comprou um computador para controlar o rendimento diário de seu trabalho. Toda vez que ele traz um peso de peixes maior que o estabelecido pelo regulamento de pesca do Estado (50 quilos), ele deve pagar uma multa de R$ 4,00 por quilo excedente. João precisa que você faça um programa que leia o peso do peixe e verifique se há excesso. Se houver, exibir o valor de excesso e o valor total da multa que João deverá pagar. Caso contrário, exibir apenas a quantidade de quilos pescados.
+
+### Elabore um programa que leia o código e o número de horas trabalhadas de um operário. Após, calcule o salário sabendo-se que ele ganha R$ 10,00 por hora. Quando o número de horas excederem a 50, calcule o excesso de pagamento. O valor da hora excedente é de R$ 20,00. Deve ser exibido no final do programa o salário total e o valor excedente.
+```
+aqui
+```
+
+### Faça uma função que verifique se o numero é par ou impar. Mostre a mensagem no final.
+```
+aqui
+```
+
+### Faça um programa com funções que calcule o peso ideal homens: 72,7 * Altura – 58. Mulheres: 62,1 * altura -44,7. Informe no final se a pessoa está com o peso ideal, se precisa emagrecer quando estiver 3kg acima do ideal ou se precisa engordar quando estiver com 3kg abaixo do peso ideal.
+```
+aqui
+```
+
+### Elabore um programa que, dada a idade de um nadador, classifique-o em uma das seguintes categorias, sabendo que crianças com idade inferior a 5 anos ainda não podem competir oficialmente:
+. Infantil A: 5 a 7 anos
+. Infantil B: 8 a 11 anos
+. Juvenil A: 12 a 13 anos
+. Juvenil B: 14 a 17 anos
+. Adultos: Maiores de 18 anos
+```
+aqui
+```
+
+# Expressões de Loop - Estruturas de repetição
+## While
+## Do While
+## For
+## Exercício
+### Faça um programa que leia as notas finais dos alunos de uma disciplina, calcule e informe a média da turma e informe o aluno com a nota maior.
+
+
+
+
+
 # Seletores
 
 ## Seletores de classe
