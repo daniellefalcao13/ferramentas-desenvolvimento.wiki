@@ -17,6 +17,19 @@ var num1, num2, num3, num4, num5;
 			alert(resultado);
 		}
 		soma(2,2,1,1,1)
+
+
+var numbers = [ 2, 2, 2 ];
+		var i, len;
+		for(i=0, len=numbers.length; i<len; i++)
+		{
+			var count = numbers[i] * numbers[i];
+			
+			count += count;
+			var resultado = count;
+			alert(resultado);
+		}
+
 ```
 
 Faça um algoritmo que leia 4 notas e informe a média deles.
