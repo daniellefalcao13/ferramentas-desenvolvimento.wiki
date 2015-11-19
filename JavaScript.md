@@ -10,7 +10,13 @@
 ## Exercício
 Faça um programa que 4 valores, calcule o quadrado de cada um, some todos os resultados e mostre o resultado final.
 ```
-aqui
+var num1, num2, num3, num4, num5;
+		function soma(num1, num2, num3, num4, num5)
+		{
+			var resultado = (num1*num1) + (num2*num2) + (num3*num3) + (num4*num4) + (num5*num5);
+			alert(resultado);
+		}
+		soma(2,2,1,1,1)
 ```
 
 Faça um algoritmo que leia 4 notas e informe a média deles.
