@@ -1,5 +1,5 @@
 
-
+  
 ### pwd
 * lista o caminho do diretório
 /Users/Danielle/Pictures
